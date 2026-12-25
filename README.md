@@ -1,6 +1,21 @@
 # SkillLink — Connecting Skilled Workers with Customers
 
+[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Express.js](https://img.shields.io/badge/Express-4-111827?style=flat-square&logo=express&logoColor=white)](https://expressjs.com/)
+[![React](https://img.shields.io/badge/React-Vite-61DAFB?style=flat-square&logo=react&logoColor=111827)](https://react.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=flat-square)](LICENSE)
+
 SkillLink is a full-stack **MERN** (`MongoDB`, `Express.js`, `React.js`, `Node.js`) digital workforce marketplace designed to connect customers with verified skilled workers and service professionals.
+
+```mermaid
+flowchart LR
+  Customer["Customer / Worker / Admin UI (React + Tailwind)"] -->|"JWT Auth"| API["Express REST API"]
+  API --> Discovery["MongoDB Aggregation + Haversine Radius Search"]
+  API --> Workflow["Requests -> Quotations -> Price Negotiation -> Booking"]
+  API --> Payments["Razorpay HMAC-SHA256 Checkout & Invoices"]
+  API --> DB["MongoDB / Embedded Fallback"]
+```
 
 ## Core Features Implemented
 
